@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tren Rotaları Sistemi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="mb-4">Tren Rotaları Sistemi</h1>
+        
+        <div class="row">
+            <div class="col-md-12 mb-4">
+                <h2>Hızlı Tren Tasarruf Verileri</h2>
+                <div class="table-responsive">
+                    <table class="table table-striped" id="hizliTrenTable">
+                        <thead>
+                            <tr>
+                                <th>Hat Adı</th>
+                                <th>Mesafe (km)</th>
+                                <th>Mevcut Süre (saat)</th>
+                                <th>Hızlı Tren Süresi (saat)</th>
+                                <th>Tasarruf (%)</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="col-md-12 mb-4">
+                <h2>Tren Rotaları</h2>
+                <div class="table-responsive">
+                    <table class="table table-striped" id="trainRoutesTable">
+                        <thead>
+                            <tr>
+                                <th>Rota Adı</th>
+                                <th>Mesafe (km)</th>
+                                <th>Mevcut Süre (saat)</th>
+                                <th>Hızlı Tren Süresi (saat)</th>
+                                <th>Tasarruf (%)</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="col-md-12 mb-4">
+                <h2>Rota Maliyetleri</h2>
+                <div class="table-responsive">
+                    <table class="table table-striped" id="routeCostsTable">
+                        <thead>
+                            <tr>
+                                <th>Rota ID</th>
+                                <th>Bakım Maliyeti</th>
+                                <th>Elektrik Maliyeti</th>
+                                <th>Personel Maliyeti</th>
+                                <th>Sigorta Maliyeti</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html> 
